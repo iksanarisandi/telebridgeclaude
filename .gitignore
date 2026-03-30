@@ -1,0 +1,26 @@
+# Environment & secrets
+.env
+
+# Runtime data
+bot_memory.json
+operation_log.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini
